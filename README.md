@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](README.zh-TW.md)
 
-[![CI](https://github.com/YuriCrystal/relay/actions/workflows/ci.yml/badge.svg)](https://github.com/YuriCrystal/relay/actions/workflows/ci.yml)
+[![CI](https://github.com/YuriCrystal/relay/actions/workflows/ci.yml/badge.svg)](https://github.com/YuriCrystal/relay/actions/workflows/ci.yml) [![ARL check](https://arlcoin.io/api/v1/verifications/0xf16d3e8cba4e4faa42b6e2d2445882a2abd00130487862bd5168e340faf2fd60/badge.svg)](https://arlcoin.io/verify/?id=0xf16d3e8cba4e4faa42b6e2d2445882a2abd00130487862bd5168e340faf2fd60)
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/YuriCrystal/relay)
 
 A link shortener you fully own, running on the Cloudflare edge.
